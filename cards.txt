@@ -1,0 +1,5 @@
+what is class|Used to declare a class in Java, which serves as a blueprint for creating objects.
+what is public|An access modifier that specifies a class, method, or variable is accessible by any other class in the program.
+what is static|Indicates that a particular member (variable or method) belongs to the class itself rather than to a specific instance (object) of that class.
+what is void|Used in method declarations to specify that the method does not return any value after it finishes executing.
+what is final|A non-access modifier used to make variables unchangeable (constants), prevent methods from being overridden, or stop classes from being inherited.
